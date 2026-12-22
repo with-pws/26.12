@@ -20,6 +20,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@300;400;500;600&family=Nanum+Myeongjo:wght@700;800&display=swap" rel="stylesheet">
 <style>
+  /* 한자 故 전용 (Noto Serif KR 일부) */
+  @font-face{font-family:'Hanja';src:url(hanja-400.woff2) format('woff2');font-weight:400;font-display:swap;unicode-range:U+6545}
+  @font-face{font-family:'Hanja';src:url(hanja-700.woff2) format('woff2');font-weight:700;font-display:swap;unicode-range:U+6545}
   :root{
     --ink:#1b1a17;
     --ink-soft:#54524c;
@@ -30,9 +33,9 @@
     --paper:#ffffff;
     --desk:#eceae4;
     --rule:#e4e1d8;
-    --serif:'Gowun Batang', serif;
+    --serif:'Gowun Batang', 'Hanja', serif;
     --sans:'IBM Plex Sans KR', sans-serif;
-    --display:'Nanum Myeongjo', serif;
+    --display:'Nanum Myeongjo', 'Hanja', serif;
   }
 
   *{box-sizing:border-box}
@@ -823,7 +826,7 @@
       <p><span class="todo">[여는 글]</span></p>
 
       <ol class="lead-list lead-list--tight" style="margin-top:30px">
-        <li><strong>한국세무사회</strong>가 고 박원순 시장에게 감사패를 수여했습니다.</li>
+        <li><strong>한국세무사회</strong>가 故 박원순 시장에게 감사패를 수여했습니다.</li>
         <li><strong>사회혁신가 지원사업</strong> 선정자 네 분과 오리엔테이션을 진행했습니다.</li>
         <li><strong>이경희 이사</strong>의 &lt;사회적상속기금&gt; 인터뷰를 소개합니다.</li>
         <li><strong>송경용 이사장</strong>이 신년 인사를 전합니다.</li>
@@ -841,12 +844,12 @@
   <div class="page__top page__top--bare"></div>
 
   <div class="page__body">
-    <h2 class="h-lead">한국세무사회<br class="br-mo"> <span class="mark mark--nostar">(고)박원순 시장</span>에 <span class="nw">감사패 수여</span></h2>
+    <h2 class="h-lead">한국세무사회<br class="br-mo"> <span class="mark mark--nostar">(故)박원순 시장</span>에 <span class="nw">감사패 수여</span></h2>
 
     <section class="news">
       <figure class="photo rise"><div class="ph">사진: 감사패 전달</div></figure>
       <div class="prose">
-        <p>지난 12월 2일(수), 한국세무사회관에서 열린 ‘전국 마을세무사 대회’에서 한국세무사회가 <strong>고 <span class="nw">박원순</span> <span class="nw">시장</span></strong>에게 감사패를 수여했습니다.</p>
+        <p>지난 12월 2일(수), 한국세무사회관에서 열린 ‘전국 마을세무사 대회’에서 한국세무사회가 <strong>故 <span class="nw">박원순</span> <span class="nw">시장</span></strong>에게 감사패를 수여했습니다.</p>
         <p><strong class="nw">&lt;마을세무사&gt;</strong>는 주민들에게 무료로 세무상담을 해주는 제도입니다. 2014년 한 세무사의 제안을 박 시장이 수용해, 이듬해 서울시에서 143명으로 출발했습니다. 2016년 전국으로 확대되었고, 지금은 <strong class="nw">1,500여 명</strong>이 활동하는 큰 조직으로 성장했다고 합니다.</p>
         <p>이날 <strong class="nw">박주신 이사</strong>가 유족을 대표하여 감사패를 받고 소감 인사도 했습니다.</p>
       </div>

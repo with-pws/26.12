@@ -794,6 +794,11 @@
   @media (max-width:480px){ .h-lead.h-lead--fit{font-size:6.25vw;line-height:1.6} }
   /* 밑줄 없이 끝에 별표만 */
   .mark--staronly{background:none;padding-bottom:0}
+  /* 별표 대신 손그림 불꽃 */
+  .mark--fire::after{display:none}
+  .mark--fire::before{right:-1.24em;top:-.74em;width:1.9em;height:1.15em;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 190 115'><g fill='none' stroke-linecap='round'><path d='M146.3 54.9Q162.8 58.1 179.3 61.6' stroke='%23e5813a' stroke-width='3.3'/><path d='M148.2 64.6Q152.2 67.8 156.4 70.9' stroke='%23f9c22b' stroke-width='3.3'/><path d='M138.5 65.8Q144.7 76.7 149.2 88.4' stroke='%23dda600' stroke-width='3.3'/><path d='M133.8 73.3Q136.6 79.3 134.9 85.6' stroke='%23f9c22b' stroke-width='3.3'/><path d='M124.2 65.7Q116.3 78.4 109.4 91.7' stroke='%23dda600' stroke-width='3.3'/><path d='M118.7 64.4Q114.7 70.9 108.0 74.3' stroke='%23f9c22b' stroke-width='3.3'/><path d='M118.9 56.0Q106.5 59.9 94.0 63.5' stroke='%23e5813a' stroke-width='3.3'/><path d='M110.9 47.7Q105.5 46.0 99.9 45.5' stroke='%23f9c22b' stroke-width='3.3'/><path d='M120.2 42.9Q108.2 34.9 97.4 25.2' stroke='%23dda600' stroke-width='3.3'/><path d='M123.8 31.4Q122.5 25.2 119.3 19.8' stroke='%23f9c22b' stroke-width='3.3'/><path d='M131.4 38.4Q128.6 24.3 130.0 9.9' stroke='%23e5813a' stroke-width='3.3'/><path d='M141.1 34.5Q144.1 27.6 148.0 21.3' stroke='%23f9c22b' stroke-width='3.3'/><path d='M144.6 43.2Q153.7 35.2 164.3 29.5' stroke='%23dda600' stroke-width='3.3'/><path d='M151.8 48.7Q159.3 46.9 166.9 46.1' stroke='%23f9c22b' stroke-width='3.3'/><path d='M56.0 64.3Q64.8 66.1 73.4 69.1' stroke='%23dda600' stroke-width='3'/><path d='M54.8 70.6Q57.0 74.6 60.3 77.6' stroke='%23f9c22b' stroke-width='3'/><path d='M48.2 69.7Q49.7 77.1 48.7 84.7' stroke='%23dda600' stroke-width='3'/><path d='M41.0 70.0Q38.5 73.1 35.8 76.0' stroke='%23f9c22b' stroke-width='3'/><path d='M40.0 64.8Q33.1 66.8 26.4 69.5' stroke='%23dda600' stroke-width='3'/><path d='M37.3 58.9Q34.1 58.6 31.3 57.1' stroke='%23f9c22b' stroke-width='3'/><path d='M43.8 54.5Q41.0 47.4 36.4 41.3' stroke='%23dda600' stroke-width='3'/><path d='M47.8 50.9Q48.1 46.7 47.7 42.5' stroke='%23f9c22b' stroke-width='3'/><path d='M53.0 54.6Q56.5 48.3 61.0 42.7' stroke='%23dda600' stroke-width='3'/><path d='M58.7 59.5Q61.7 57.6 65.2 57.9' stroke='%23f9c22b' stroke-width='3'/></g><polygon points='85.5,13.2 86.3,17.9 91.0,19.3 86.7,21.6 86.8,26.4 83.3,23.1 78.8,24.7 80.9,20.3 77.9,16.5 82.7,17.1' fill='%23f9c22b' stroke='%23f9c22b' stroke-width='1.5' stroke-linejoin='round'/><polygon points='178.0,88.6 180.1,91.8 183.9,91.4 181.5,94.3 183.0,97.8 179.4,96.4 176.6,98.9 176.8,95.2 173.6,93.2 177.2,92.3' fill='%23f9c22b' stroke='%23f9c22b' stroke-width='1.5' stroke-linejoin='round'/><polygon points='17.6,33.5 18.4,36.5 21.4,37.2 18.8,38.9 19.1,42.0 16.7,40.0 13.9,41.2 15.0,38.4 13.0,36.0 16.0,36.2' fill='%23f9c22b' stroke='%23f9c22b' stroke-width='1.5' stroke-linejoin='round'/></svg>");
+  }
   .lead-list .late, .prose .late{font-size:.82em;top:-.05em;margin-right:.08em}
 
   /* 이사장 편지 */
@@ -854,7 +859,7 @@
   <div class="page__top page__top--bare"></div>
 
   <div class="page__body">
-    <h2 class="h-lead h-lead--fit"><span class="mark mark--nostar mark--wrap">한국세무사회<br class="br-mo"> <span class="late">(故)</span>박원순 시장에게 <span class="nw mark mark--right mark--staronly">감사패 수여</span></span></h2>
+    <h2 class="h-lead h-lead--fit"><span class="mark mark--nostar mark--wrap">한국세무사회<br class="br-mo"> <span class="late">(故)</span>박원순 시장에게 <span class="nw mark mark--right mark--staronly mark--fire">감사패 수여</span></span></h2>
 
     <section class="news">
       <figure class="photo rise"><img src="award-photo3.jpg" alt="‘감사패 故 박원순’이라고 적힌 무대 화면 앞에서 감사패를 전달하는 모습"></figure>

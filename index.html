@@ -804,10 +804,13 @@
   .lead-list .late, .prose .late{font-size:.82em;top:-.05em;margin-right:.08em}
 
   /* 회원 소개 제목 */
-  .mb-label{font-size:.62em;color:var(--ink-soft);margin-right:.1em;white-space:nowrap}
-  .mb-tag{display:block;font-size:.74em;margin-top:.35em}
-  @media (max-width:760px){ .mb-tag{font-size:.78em} }
-  @media (max-width:380px){ .mb-label{font-size:.54em} }
+  .mb-label{display:block;font-size:.5em;line-height:1.4;color:var(--ink-soft);margin-bottom:.35em}
+  .mb-tag{font-size:.8em}
+  @media (max-width:760px){
+    .mb-label{font-size:.47em}
+    .mb-tag{display:block;font-size:.78em;margin-top:.35em}
+    .mb-dash{display:none}
+  }
 
   /* 이사장 편지 */
   .letter a{display:block}
@@ -958,7 +961,7 @@
   <div class="page__top page__top--bare"></div>
 
   <div class="page__body">
-    <h2 class="h-lead"><span class="mb-label">[회원을 소개합니다-1]</span> <span class="mark mark--right">이범석 회원님</span><span class="mb-tag">농부의 꿈을 현실로 일구다</span></h2>
+    <h2 class="h-lead"><span class="mb-label">[회원을 소개합니다-1]</span> <span class="mark mark--right">이범석 회원님</span><span class="mb-tag"><span class="mb-dash"> - </span>농부의 꿈을 현실로 일구다</span></h2>
 
     <section class="news">
       <figure class="photo rise">

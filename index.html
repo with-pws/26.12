@@ -803,6 +803,15 @@
   }
   .lead-list .late, .prose .late{font-size:.82em;top:-.05em;margin-right:.08em}
 
+  /* 회원 소개 제목 */
+  .mb-label{font-size:.62em;color:var(--ink-soft);margin-right:.15em}
+  .mb-label i{font-style:normal;opacity:.5;margin-left:.15em}
+  .mb-tag{font-size:.8em}
+  @media (max-width:760px){
+    .mb-tag{display:block;font-size:.78em;margin-top:.35em}
+    .mb-dash{display:none}
+  }
+
   /* 이사장 편지 */
   .letter a{display:block}
   .letter a + a{margin-top:14px}
@@ -952,10 +961,9 @@
   <div class="page__top page__top--bare"></div>
 
   <div class="page__body">
-    <h2 class="h-lead">회원 소개 | <span class="mark mark--right">이범석 회원</span></h2>
+    <h2 class="h-lead"><span class="mb-label">회원 소개 <i>|</i></span> <span class="mark mark--right">이범석 회원</span><span class="mb-tag"><span class="mb-dash"> – </span>농부의 꿈을 현실로 일구다</span></h2>
 
     <section class="news">
-      <h3 class="h-sub">농부의 꿈을 현실로 일구다</h3>
       <figure class="photo rise photo--cap">
         <img src="member.jpg" alt="비닐하우스 오이밭에서 팔짱을 끼고 웃고 있는 이범석 회원">
         <figcaption style="text-align:right"><a href="https://nongup.gg.go.kr/noti/120990?c_pid=131043" target="_blank" rel="noopener" style="color:inherit">사진=경기도농업기술원(김정호)</a></figcaption>
